@@ -1,0 +1,33 @@
+{
+  "video_info": {
+    "total_frames_processed": 467,
+    "total_time_seconds": 53.09,
+    "average_fps": 8.8
+  },
+  "detection_metrics": {
+    "total_detections": 475,
+    "avg_detections_per_frame": 1.01
+  },
+  "tracking_metrics": {
+    "total_unique_tracks": 2,
+    "avg_active_tracks": 0.72,
+    "max_active_tracks": 2
+  },
+  "performance_metrics": {
+    "avg_processing_time_ms": 96.34,
+    "min_fps": 3.87,
+    "max_fps": 16.68
+  },
+  "track_history": {
+    "0": {
+      "frames_visible": 256,
+      "first_frame": 0,
+      "last_frame": 467
+    },
+    "2": {
+      "frames_visible": 82,
+      "first_frame": 73,
+      "last_frame": 328
+    }
+  }
+}
